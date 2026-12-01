@@ -7,3 +7,5 @@
 **Chapitre 3:** Probabilité et lois ([Slides](https://github.com/Hamrita/Statistique/blob/main/Chapitre%203/Chap%203.pdf)) ([TD 4](https://github.com/Hamrita/Statistique/blob/main/Chapitre%203/TD4.pdf))
 
 **Chapitre 4:** Lois usuelles ([Slides](https://github.com/Hamrita/Statistique/blob/main/Chapitre%204/Lois-Usuelles.pdf))([TD 5](https://github.com/Hamrita/Statistique/blob/main/Chapitre%204/TD5.pdf)) ([Table de la loi normale](https://github.com/Hamrita/Statistique/blob/main/Chapitre%204/Table.pdf))
+
+[Série de Révision]()
