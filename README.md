@@ -8,4 +8,4 @@
 
 **Chapitre 4:** Lois usuelles ([Slides](https://github.com/Hamrita/Statistique/blob/main/Chapitre%204/Lois-Usuelles.pdf))([TD 5](https://github.com/Hamrita/Statistique/blob/main/Chapitre%204/TD5.pdf)) ([Table de la loi normale](https://github.com/Hamrita/Statistique/blob/main/Chapitre%204/Table.pdf))
 
-[Série de Révision]()
+[Série de Révision](https://github.com/Hamrita/Statistique/blob/main/Chapitre%204/SerieRevision.pdf)
